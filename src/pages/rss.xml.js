@@ -5,8 +5,8 @@ export async function GET(context) {
   const posts = (await getCollection('posts', (p) => !p.data.draft))
     .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
   return rss({
-    title: 'Toby Rogers',
-    description: 'Essays on product, strategy and creativity by Toby Rogers.',
+    title: 'toby rogers',
+    description: 'essays on product, strategy and creativity by toby rogers.',
     site: context.site,
     items: posts.map((p) => ({
       title: p.data.title,

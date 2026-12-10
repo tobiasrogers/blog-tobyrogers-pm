@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 interface Props { title: string; description?: string; article?: boolean; image?: string; }
-const { title, description = 'Essays on product, strategy and creativity by Toby Rogers.', article = false, image } = Astro.props;
+const { title, description = 'essays on product, strategy and creativity by toby rogers.', article = false, image } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const imageUrl = image ? new URL(image, Astro.site).toString() : undefined;
 const path = Astro.url.pathname;
@@ -11,10 +11,10 @@ const path = Astro.url.pathname;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title === 'Toby Rogers' ? title : `${title} | Toby Rogers`}</title>
+    <title>{title === 'toby rogers' ? title : `${title} | toby rogers`}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/rss+xml" title="Toby Rogers" href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title="toby rogers" href="/rss.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,7 +31,7 @@ const path = Astro.url.pathname;
   <body>
     <div class="wrap">
       <header>
-        <a class="brand" href="/">Toby Rogers</a>
+        <a class="brand" href="/">toby rogers</a>
         <nav>
           <a href="/start-here" aria-current={path.startsWith('/start-here') ? 'page' : undefined}>start here</a>
           <a href="/now" aria-current={path.startsWith('/now') ? 'page' : undefined}>now</a>
@@ -41,10 +41,10 @@ const path = Astro.url.pathname;
       </header>
       <main><slot /></main>
       <footer>
-        &copy; {new Date().getFullYear()} Toby Rogers &middot;
+        &copy; {new Date().getFullYear()} toby rogers &middot;
         <a href="https://www.tobyrogers.pm">tobyrogers.pm</a> &middot;
-        <a href="https://bsky.app/profile/tobyrogers.pm">Bluesky</a> &middot;
-        Published on the AT Protocol
+        <a href="https://bsky.app/profile/tobyrogers.pm">bluesky</a> &middot;
+        published on the at protocol
       </footer>
     </div>
   </body>

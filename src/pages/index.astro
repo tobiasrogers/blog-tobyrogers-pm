@@ -5,7 +5,7 @@ const posts = (await getCollection('posts', (p) => !p.data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const fmt = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
 ---
-<Base title="Toby Rogers">
+<Base title="toby rogers">
   <ul class="post-list">
     {posts.map((p) => (
       <li>
@@ -15,5 +15,5 @@ const fmt = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC
       </li>
     ))}
   </ul>
-  {posts.length === 0 && <p>No posts yet.</p>}
+  {posts.length === 0 && <p>no posts yet.</p>}
 </Base>
