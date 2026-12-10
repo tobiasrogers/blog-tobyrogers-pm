@@ -10,7 +10,7 @@ The vault copy of a post (or page - see below) is the original. `src/content/pos
 
 1. `npm install`
 2. Create a `.env` file (gitignored, never committed) with
-   `BLOG_VAULT_DIR="/path/to/vault/Blog"`. `npm run sync` and `npm run release`
+   `BLOG_VAULT_DIR="/path/to/vault/Blog"` (and `PAGES_VAULT_DIR="/path/to/vault/Pages"`). `npm run sync` and `npm run release`
    pick this up automatically, so you never have to pass the path by hand.
 3. `npx sequoia login` (OAuth with your Bluesky account).
 4. `npx sequoia init`. Use these answers: site URL `https://blog.tobyrogers.pm`,
@@ -55,8 +55,8 @@ folder as an argument to override `.env` for a one-off run).
 ### Images
 
 Drag or paste an image into the note - Obsidian saves it and inserts
-`![[Pasted image ….png]]`. Put it in an `attachments` folder inside the blog
-folder (or set `BLOG_ATTACHMENT_DIRS`, path-separator separated, to wherever
+`![[Pasted image ….png]]`. Put it in an `Attachments` folder inside the blog
+folder (e.g. `Blog/Attachments`) (or set `BLOG_ATTACHMENT_DIRS`, path-separator separated, to wherever
 Obsidian actually saves attachments - check Settings -> Files and links). The
 sync script finds it, copies it into `public/images/`, and rewrites the embed.
 

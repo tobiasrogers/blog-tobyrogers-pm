@@ -65,6 +65,7 @@ async function findImage(name, notePath) {
   const candidates = [
     path.join(path.dirname(notePath), name),
     path.join(src, name),
+    path.join(src, 'Attachments', name),
     path.join(src, 'attachments', name),
     ...attachmentDirs.map((d) => path.join(d, name)),
   ];
