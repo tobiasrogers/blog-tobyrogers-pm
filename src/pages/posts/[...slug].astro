@@ -17,4 +17,7 @@ const fmt = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC
     {post.data.image && <img class="header-image" src={post.data.image} alt={post.data.title} />}
     <Content />
   </article>
+  <!-- Replies to the post's Bluesky announcement, found via its site.standard.document link tag -->
+  <sequoia-comments class="comments" hide="auto"></sequoia-comments>
+  <script is:inline type="module" src="/components/sequoia-comments.js"></script>
 </Base>

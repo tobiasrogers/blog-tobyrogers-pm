@@ -29,3 +29,13 @@ img { display:block; margin:0 auto; max-width:100%; height:auto; }
 .header-image { margin:1.5rem auto; }
 pre { overflow-x:auto; background:var(--rule); padding:1rem; font-size:.85rem; }
 footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); font:.85rem Inter, system-ui, sans-serif; color:var(--muted); }
+.comments {
+  display:block; margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--rule);
+  --sequoia-fg-color: var(--fg);
+  --sequoia-bg-color: var(--bg);
+  --sequoia-border-color: var(--rule);
+  --sequoia-accent-color: var(--accent2);
+  --sequoia-secondary-color: var(--muted);
+  --sequoia-font-family: Inter, system-ui, sans-serif;
+  --sequoia-border-radius: 0;
+}

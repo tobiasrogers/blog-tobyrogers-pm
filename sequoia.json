@@ -11,5 +11,12 @@
     "publishDate": "date",
     "coverImage": "image"
   },
-  "publishContent": true
+  "publishContent": true,
+  "bluesky": {
+    "enabled": true,
+    "maxAgeDays": 7
+  },
+  "ui": {
+    "components": "public/components"
+  }
 }

@@ -101,8 +101,16 @@ Notes without `title` and `date`, and notes with `draft: true`, are skipped.
   nothing redirects. Either keep write.as live on its own `*.write.as` address,
   or add a Cloudflare redirect rule later.
 - Remove the custom domain from write.as before attaching it in Cloudflare.
-- `bluesky.enabled` in `sequoia.json` is `false`. Setting it to `true` makes `publish`
-  also post each new article to Bluesky.
+- `bluesky.enabled` in `sequoia.json` is `true`: `publish` also posts each new article
+  to Bluesky (title, description, link card), once per post. Posts dated more than
+  `maxAgeDays` (7) ago are never announced. The post text is the title plus the
+  description, so write the description with Bluesky in mind.
+- Replies and quote-posts on that Bluesky announcement show as comments under the
+  post (`public/components/sequoia-comments.js`, installed by `sequoia add sequoia-comments`).
+  Posts published before announcements were switched on show "Comments are not enabled
+  for this post". Moderate from Bluesky itself (hide reply, block).
+- Bluesky gets the announcement when you `release`, before `git push` deploys the page,
+  so push straight after releasing or the link will briefly 404.
 - Everything published is public on the network. Keep drafts in the vault with
   `draft: true`.
 - If a post is edited, `sequoia publish` updates the existing record (it tracks hashes in
