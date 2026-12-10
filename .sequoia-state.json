@@ -5,6 +5,12 @@
       "atUri": "at://did:plc:2fhybrv44qxdv2f4hhc4cx3t/site.standard.document/3mycq7j5bkr2s",
       "lastPublished": "2026-12-10T10:06:07.859Z",
       "slug": "hello-world"
+    },
+    "src/content/posts/the-story-is-the-strategy.md": {
+      "contentHash": "74b738c3da9cfc4e084e793327989136231801277fe5f2f453df4c73cd4b2cf0",
+      "atUri": "at://did:plc:2fhybrv44qxdv2f4hhc4cx3t/site.standard.document/3n4cny45ie72c",
+      "lastPublished": "2026-12-10T10:24:48.022Z",
+      "slug": "the-story-is-the-strategy"
     }
   },
   "publication": {
