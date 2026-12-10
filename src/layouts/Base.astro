@@ -33,10 +33,10 @@ const path = Astro.url.pathname;
       <header>
         <a class="brand" href="/">Toby Rogers</a>
         <nav>
-          <a href="/start-here" aria-current={path.startsWith('/start-here') ? 'page' : undefined}>Start here</a>
-          <a href="/now" aria-current={path.startsWith('/now') ? 'page' : undefined}>Now</a>
-          <a href="/links" aria-current={path.startsWith('/links') ? 'page' : undefined}>Links</a>
-          <a href="/rss.xml">RSS</a>
+          <a href="/start-here" aria-current={path.startsWith('/start-here') ? 'page' : undefined}>start here</a>
+          <a href="/now" aria-current={path.startsWith('/now') ? 'page' : undefined}>now</a>
+          <a href="/links" aria-current={path.startsWith('/links') ? 'page' : undefined}>links</a>
+          <a href="/rss.xml">rss</a>
         </nav>
       </header>
       <main><slot /></main>
