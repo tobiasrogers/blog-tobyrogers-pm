@@ -1,6 +1,6 @@
 ---
-title: Start here
-description: A little about me, my career, and how to get in touch.
+title: start here
+description: a little about me, my career, and how to get in touch.
 ---
 Hi! I'm Toby 👋
 
