@@ -1,9 +1,9 @@
 {
   "posts": {
     "src/content/posts/hello-world.md": {
-      "contentHash": "97092dfebc95752fa6cb8a3851d8367576653e72229bfa8fa8cd2ebb99ac2f91",
+      "contentHash": "24fd74297978b5b3721f7935b25a107ed29e6f28657691e3143ed0877a2143e4",
       "atUri": "at://did:plc:2fhybrv44qxdv2f4hhc4cx3t/site.standard.document/3mycq7j5bkr2s",
-      "lastPublished": "2026-10-20T13:23:57.132Z",
+      "lastPublished": "2026-12-10T10:06:07.859Z",
       "slug": "hello-world"
     }
   },

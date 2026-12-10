@@ -2,30 +2,30 @@
 title: start here
 description: a little about me, my career, and how to get in touch.
 ---
-Hi! I'm Toby 👋
+hi! i'm toby 👋
 
-I help innovative tech companies make smarter product decisions.
+i help innovative tech companies make smarter product decisions.
 
-I'm passionate about product, strategy, creativity and innovation, and love trying to figure out how to solve complicated customer problems.
+i'm passionate about product, strategy, creativity and innovation, and love trying to figure out how to solve complicated customer problems.
 
-## Career
+## career
 
-I'm Head of Product at [hedgehog lab](https://hedgehoglab.com/) where I help our clients turn their product vision into reality. Previously, I was Head of Product at [Pebble](https://mypebble.co.uk/), where I managed a portfolio of financial management products for schools. Before then, I was part of the founding team at [Eduprise](https://eduprise.co.uk) where I led the development of the company's industry-leading marketing and communications software and services as Head of Strategy.
+i'm head of product at [hedgehog lab](https://hedgehoglab.com/) where i help our clients turn their product vision into reality. previously, i was head of product at [pebble](https://mypebble.co.uk/), where i managed a portfolio of financial management products for schools. before then, i was part of the founding team at [eduprise](https://eduprise.co.uk) where i led the development of the company's industry-leading marketing and communications software and services as head of strategy.
 
-I got my first taste of product management as a Business Analyst on [npower](https://en.wikipedia.org/wiki/Npower_(United_Kingdom))'s £500m SAP implementation where I quickly learned everything that's wrong with Waterfall software development.
+i got my first taste of product management as a business analyst on [npower](https://en.wikipedia.org/wiki/Npower_(United_Kingdom))'s £500m sap implementation where i quickly learned everything that's wrong with waterfall software development.
 
-I'm a non-technical product manager with a background in media and education.
+i'm a non-technical product manager with a background in media and education, who loves getting hands-on with ai.
 
-## About me
+## about me
 
-I used to be a professional music journalist until I realised I couldn't pay the mortgage with free CDs and guestlist passes. I've written for high profile publications on both sides of the Atlantic including [NME](https://www.nme.com/), [Dazed & Confused](https://www.dazeddigital.com/), [Paste](https://www.pastemagazine.com/), and [Ghettoblaster](https://ghettoblastermagazine.com/) (among others).
+i used to be a professional music journalist until i realised i couldn't pay the mortgage with free cds and guestlist passes. i've written for high profile publications on both sides of the atlantic including [nme](https://www.nme.com/), [dazed & confused](https://www.dazeddigital.com/), [paste](https://www.pastemagazine.com/), and [ghettoblaster](https://ghettoblastermagazine.com/) (among others).
 
-I was identified as having ADHD as a child, but have never had an adult diagnosis. I've still got plenty of the traits, though, and have spent a lot of time building my own productivity frameworks to help me stay focused. I'm currently using a mashup of David Allen's [Getting Things Done](https://www.goodreads.com/book/show/1633.Getting_Things_Done), Tiago Forte's [PARA method](https://fortelabs.co/blog/para/), and J.D. Meier's [Agile Results](https://gettingresults.com/).
+i was identified as having adhd as a child, but have never had an adult diagnosis. i've got all the traits, though, and have spent a lot of time building my own productivity frameworks to help me stay focused. i'm currently using a mashup of david allen's [getting things done](https://www.goodreads.com/book/show/1633.Getting_Things_Done), tiago forte's [para method](https://fortelabs.co/blog/para/), and j.d. meier's [agile results](https://gettingresults.com/).
 
-I'm a lifelong cult movie nerd, and am trying to build a definitive collection of Italian Giallos and Poliziotteschi. I'm an avid record collector and have an awesome collection of garage rock, psychedelia, punk, and indie on vinyl.
+i'm a lifelong cult movie nerd, and am trying to build a definitive collection of italian giallos and poliziotteschi. i'm an avid record collector and have an awesome collection of garage rock, psychedelia, punk, and indie on vinyl.
 
-I'm rapidly hurtling towards middle age but still stand at the front at gigs. I won't turn into the bald fat man in the red BMW convertible.
+i'm rapidly hurtling towards middle age but still stand at the front at gigs. i won't turn into the bald fat man in the red bmw convertible.
 
-## Contact
+## contact
 
-Follow me on [Bluesky](https://bsky.app/profile/tobyrogers.pm) or [LinkedIn](https://www.linkedin.com/in/tobiasrogers) – *my DMs are always open*.
+follow me on [bluesky](https://bsky.app/profile/tobyrogers.pm) or [linkedin](https://www.linkedin.com/in/tobiasrogers) – *my dms are always open*.
